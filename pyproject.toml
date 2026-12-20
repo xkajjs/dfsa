@@ -1,0 +1,17 @@
+[project]
+name = "a-share-quant"
+version = "0.1.0"
+description = "A lightweight A-share data download and backtesting example"
+requires-python = ">=3.10"
+dependencies = [
+    "akshare>=1.16.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
