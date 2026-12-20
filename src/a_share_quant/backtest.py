@@ -59,7 +59,7 @@ def backtest(
         if row["signal"] == 1 and shares == 0:
             pending_action = "buy"
         elif row["exit"] == 1 and shares > 0:
-            pending_action = "sell'
+            pending_action = "sell"
 
         equity = cash + shares * float(row["close"])
         equity_curve.append(equity)
